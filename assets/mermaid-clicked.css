@@ -1,0 +1,17 @@
+/* Mermaid Clickable Nodes */
+
+.mermaid svg a {
+    cursor: pointer;
+}
+
+.mermaid svg a:hover {
+    opacity: 0.8;
+}
+
+.mermaid svg a:hover path,
+.mermaid svg a:hover polygon,
+.mermaid svg a:hover rect,
+.mermaid svg a:hover ellipse,
+.mermaid svg a:hover circle {
+    fill: #666 !important;
+}

@@ -1,0 +1,26 @@
+{
+  "name": "gitbook-plugin-mermaid-clicked",
+  "version": "1.0.0",
+  "description": "Mermaid plugin with clickable nodes for GitBook internal links",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "gitbook",
+    "gitbook-plugin",
+    "mermaid",
+    "clickable",
+    "navigation"
+  ],
+  "author": "loverbabyz",
+  "license": "MIT",
+  "engines": {
+    "honkit": ">=1.0.0",
+    "gitbook": ">=2.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/loverbabyz/gitbook-plugin-mermaid-clicked"
+  }
+}
